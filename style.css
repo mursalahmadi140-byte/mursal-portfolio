@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+} 
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f3f8;
+    color: #333;
+    line-height: 1.7;
+} 
+
+header {
+    background: linear-gradient(135deg, #8e3565, #c77d9b);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+} 
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+} 
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 12px;
+} 
+
+nav {
+    background: #512b45;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+} 
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+} 
+
+nav a:hover {
+    color: #ffc8dd;
+} 
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+} 
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    animation: appear 0.8s ease;
+} 
+
+section h2 {
+    color: #8e3565;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f3c4d8;
+    padding-bottom: 8px;
+} 
+
+.section-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 12px 0 18px;
+} 
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} 
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+} 
+
+.skills span {
+    background: #8e3565;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+} 
+
+.blog-card {
+    background: #fceef4;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+} 
+
+.blog-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+} 
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+} 
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+} 
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+} 
+
+button {
+    background: #8e3565;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+} 
+
+button:hover {
+    background: #512b45;
+} 
+
+footer {
+    background: #512b45;
+    color: white;
+    text-align: center;
+    padding: 22px;
+} 
+
+.dark-mode {
+    background: #222;
+    color: white;
+} 
+
+.dark-mode section {
+    background: #333;
+    color: white;
+} 
+
+.dark-mode .blog-card {
+    background: #48404a;
+} 
+
+.dark-mode section h2 {
+    color: #ffc8dd;
+} 
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    } 
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    } 
+
+    main {
+        width: 95%;
+    }
+}
+
+
+
+
+
+
